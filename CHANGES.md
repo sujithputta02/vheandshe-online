@@ -271,7 +271,8 @@ Replaced the gallery-white room with a boutique fitting-room atmosphere (`z = -1
 
 ## 17. Enhancement — smoother homepage walk-in scroll (GitHub #4)
 
-**Date:** 2026-12-04 · **Reported by:** `vishnu322010326030` · **Fixed by:** `@sujithputta02`
+**Date:** 2026-12-04 · **Reported by:** `vishnu322010326030` · **Fixed by:** `@sujithputta02`  
+**Status:** **Done** — merged on upstream `main` as [PR #19](https://github.com/genvaluelabs-a11y/vheandshe-online/pull/19); [issue #4](https://github.com/genvaluelabs-a11y/vheandshe-online/issues/4) **closed**.
 
 **Issue:** Scrolling through the homepage 3D walk-in caused visible jank/jerks (especially on phones) while the camera and fitting-room spin advanced.
 
@@ -298,4 +299,5 @@ Replaced the gallery-white room with a boutique fitting-room atmosphere (`z = -1
 - Try on (`/try-on/`): with the page scrolled mid-way, vertical `wheel` over the 3D view does not call `preventDefault` (page scroll is allowed); at the top, upward wheel still rotates the dress.
 - Shop hero at 1400px wide: hero blurb no longer overlaps the side image (browser geometry check).
 - Branded sign-up email rendered in the browser with sample values; every template placeholder is a valid Supabase variable, and `email-logo.png` is included in the static build.
-- Not yet visually confirmed: deal badges and the bag note (no pieces are tagged yet), and frame-rate numbers for the showroom and fitting room after the performance changes (the browser measurement was interrupted).
+- **GitHub #4 (walk-in scroll jank):** Shipped on `main` via PR #19 — scroll coalescing, ref-based fitting-room degree UI, and scroll-time GPU easing; issue closed.
+- Not yet visually confirmed: deal badges and the bag note (no pieces are tagged yet), and formal FPS numbers for the showroom/fitting room (subjective scroll pass on homepage is the acceptance check for #4).
